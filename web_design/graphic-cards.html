@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<head>
+  <title>Chip Hunter</title>
+  <link rel="stylesheet" href="mainCSS.css" />
+</head>
+<body>
+  <div class="filters-overlay"></div>
+  <header class="top-header">
+    <div class="left-box">
+      <img src="media/menu-icon.svg" alt="menu-icon" />
+      <a href="index.html">
+        <img src="media/logo-icon.svg" alt="chip-hunter-logo" />
+      </a>
+    </div>
+    <div class="center-box">
+      <form id="globalSearch" class="search-box">
+        <input type="text" id="searchInput" placeholder="Search..." />
+        <button type="submit" class="search-btn">
+          <img class="search-icon" src="media/search-icon.svg" alt="search" />
+        </button>
+      </form>
+    </div>
+    <div class="right-box">
+      <a class="favorites-container">
+        <img src="media/heart-icon.svg" alt="heart-icon" />
+        <div class="my-favorites-link">My Favorites</div>
+      </a>
+      <a href="login.html" class="log-in-container">
+        <img src="media/log-in-icon.svg" alt="log-in-icon" />
+        <div class="Log-in">Log-in</div>
+      </a>
+    </div>
+    <div class="categories-bar">
+      <nav class="categories-nav">
+        <a href="graphic-cards.html">Graphic cards</a>
+        <a href="#">Processors</a>
+        <a href="#">Motherboards</a>
+        <a href="#">RAM</a>
+        <a href="#">Power supplies</a>
+        <a href="#">SSD</a>
+        <a href="#">Coolers</a>
+        <a href="#">PC cases</a>
+      </nav>
+    </div>
+  </header>
+  <section class="category-header">
+    <h1>Graphic cards</h1>
+    <span class="items-count">(16 items)</span>
+  </section>
+  <section class="categoty-layout">
+    <button class="open-filters-btn">
+      <img src="media/filter-icon.svg" alt="" />
+      Filters
+    </button>
+    <aside class="filters">
+      <div class="stroke">
+        <img src="media/filter-icon.svg" alt="" />
+        <h3>Filters</h3>
+      </div>
+
+      <form>
+        <div class="filter-group">
+          <h4>Manufacturer:</h4>
+          <label class="checkbox">
+            <input type="checkbox" value="nvidia" class="filter-manufacturer" />
+            <span class="checkmark"></span>
+            <img src="media/pngfind.com-nvidia-logo-png-795812 1.svg" alt="" />
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="amd" class="filter-manufacturer" />
+            <span class="checkmark"></span>
+            <img src="media/amd-logo2.svg" alt="" />
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="intel" class="filter-manufacturer" />
+            <span class="checkmark"></span>
+            <img src="media/Intel_logo.svg" alt="" />
+          </label>
+          <div class="line"></div>
+          <h4>Brand:</h4>
+          <label class="checkbox">
+            <input type="checkbox" value="msi" class="filter-brand" />
+            <span class="checkmark"></span>
+            <img src="media/msi-5-logo.svg" alt="" />
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="asus" class="filter-brand" />
+            <span class="checkmark"></span>
+            <img src="media/asus-company-logo.svg" alt="" />
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="gigabyte" class="filter-brand" />
+            <span class="checkmark"></span>
+            <img src="media/gigabyte-logo3.svg" alt="" />
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="palit" class="filter-brand" />
+            <span class="checkmark"></span>
+            <img src="media/palit-logo.svg" alt="" />
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="pny" class="filter-brand" />
+            <span class="checkmark"></span>
+            <img src="media/pny-logo.svg" alt="" />
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="asrock" class="filter-brand" />
+            <span class="checkmark"></span>
+            <img src="media/asrock-logo.svg" alt="" />
+          </label>
+          <div class="line"></div>
+          <h4>RAM Size:</h4>
+          <label class="checkbox">
+            <input type="checkbox" value="2" class="filter-memory" />
+            <span class="checkmark"></span>
+            <p>2GB</p>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="6" class="filter-memory" />
+            <span class="checkmark"></span>
+            <p>6GB</p>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="8" class="filter-memory" />
+            <span class="checkmark"></span>
+            <p>8GB</p>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="10" class="filter-memory" />
+            <span class="checkmark"></span>
+            <p>10GB</p>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="12" class="filter-memory" />
+            <span class="checkmark"></span>
+            <p>12GB</p>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="16" class="filter-memory" />
+            <span class="checkmark"></span>
+            <p>16GB</p>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" value="24" class="filter-memory" />
+            <span class="checkmark"></span>
+            <p>24GB</p>
+          </label>
+        </div>
+      </form>
+    </aside>
+    <div class="gpus-product">
+      <div class="sort-bar">
+        <span>Sort by:</span>
+        <a href="#" data-sort="price-asc">Price ↑</a>
+        <a href="#" data-sort="price-desc">Price ↓</a>
+        <a href="#" data-sort="propositions">Propositions</a>
+      </div>
+      <div class="product-grid">
+        <div
+          class="product-card"
+          data-brand="msi"
+          data-manufacturer="nvidia"
+          data-memory="12"
+          data-title="msi geforce rtx 5070 gaming trio oc"
+          data-price="499"
+          data-propositions="6"
+        >
+          <div class="top-side">
+            <a href="product.html" class="left-side">
+              <img src="media/msi-rtx-5070-thumbnail.svg" alt="" />
+            </a>
+            <div class="right-col">
+              <a class="product-title" href="product.html">
+                MSI GeForce RTX™ 5070 GAMING TRIO OC
+              </a>
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>12GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2610 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£499</span></p>
+            </div>
+            <button onclick="goToDetails()" class="view-btn">
+              View Details
+            </button>
+            <a href="product.html#compare">6 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="gigabyte"
+          data-manufacturer="amd"
+          data-memory="16"
+          data-title="gigabyte radeon rx 9060 xt gaming oc"
+          data-price="322"
+          data-propositions="8"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/gigabyte-radeon-9060.svg" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title">
+                Gigabyte Radeon RX 9060 XT Gaming OC
+              </a>
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>16GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR6</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2000 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£322</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">8 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="asus"
+          data-manufacturer="nvidia"
+          data-memory="6"
+          data-title="asus geforce rtx 3050 dual oc gaming"
+          data-price="181"
+          data-propositions="5"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/asus-rtx-3050.svg" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title">
+                ASUS GeForce RTX 3050 DUAL OC Gaming
+              </a>
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>6GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR6</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>1500 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£181</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">5 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="asrock"
+          data-manufacturer="intel"
+          data-memory="12"
+          data-title="intel arc b580 challenger dual oc"
+          data-price="239"
+          data-propositions="3"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img
+                src="media/Intel Arc B580 Challenger 12GB OC(M1) 2.svg"
+                alt=""
+              />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >Asrock Intel ARC B580 Challenger DUAL OC</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>12GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR6</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2740 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£239</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">3 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="asus"
+          data-manufacturer="amd"
+          data-memory="16"
+          data-title="asus radeon rx 9070 xt prime oc"
+          data-price="584"
+          data-propositions="6"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/rx-9070-xt-thumbnail.svg" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >Asus Radeon RX 9070 XT Prime OC</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>16GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2460 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£584</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">6 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="msi"
+          data-manufacturer="nvidia"
+          data-memory="8"
+          data-title="msi geforce rtx 5060 inspire 2x oc"
+          data-price="259"
+          data-propositions="5"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/inspire-5060.svg" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >MSI GeForce RTX 5060 INSPIRE 2X OC</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>8GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2860 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£259</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">5 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="palit"
+          data-manufacturer="nvidia"
+          data-memory="16"
+          data-title="palit geforce rtx 5080 gaming pro oc"
+          data-price="1049"
+          data-propositions="7"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/palit-rtx-5080.png" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >Palit GeForce RTX 5080 Gaming Pro OC</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>16GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2700 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£1,049</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">7 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="pny"
+          data-manufacturer="nvidia"
+          data-memory="16"
+          data-title="pny geforce rtx 5060 ti dual fan"
+          data-price="409"
+          data-propositions="2"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/pny-rtx-4060ti.png" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >PNY GeForce RTX 5060 Ti Dual Fan</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>16GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2572 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£409</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">2 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="msi"
+          data-manufacturer="nvidia"
+          data-memory="2"
+          data-title="msi geforce gtx 1050 gaming x"
+          data-price="139"
+          data-propositions="4"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/gtx-1050.png" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title">MSI GeForce GTX 1050 GAMING X</a>
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>2GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR5</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>1493 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£139</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">4 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="pny"
+          data-manufacturer="nvidia"
+          data-memory="24"
+          data-title="pny geforce rtx 4090 verto triple fan edition"
+          data-price="2243"
+          data-propositions="8"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/pny-rtx-4090-verto-triple-fan-gr.png" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >PNY GeForce RTX 4090 VERTO Triple Fan Edition</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>24GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2235 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£2,243</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">8 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="asrock"
+          data-manufacturer="intel"
+          data-memory="10"
+          data-title="intel arc a770 phantom gaming d"
+          data-price="299"
+          data-propositions="7"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/intel-arc-a770.png" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >Asrock Intel ARC A770 Phantom Gaming D</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>10GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR6</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2200 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£299</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">7 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="gigabyte"
+          data-manufacturer="nvidia"
+          data-memory="16"
+          data-title="gigabyte geforce rtx 5070 ti windforce sff"
+          data-price="799"
+          data-propositions="11"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/gigabyte-rtx-5070ti.png" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >Gigabyte GeForce RTX 5070 Ti Windforce SFF</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>16GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2497 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£799</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">11 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="palit"
+          data-manufacturer="nvidia"
+          data-memory="12"
+          data-title="palit geforce rtx 5070 infinity 3 sff"
+          data-price="529"
+          data-propositions="9"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/palit-rtx-5070.png" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >Palit GeForce RTX 5070 Infinity 3 SFF</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>12GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2512 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£529</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">9 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="asrock"
+          data-manufacturer="amd"
+          data-memory="8"
+          data-title="asrock radeon rx 9060 xt challenger oc"
+          data-price="299"
+          data-propositions="6"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img
+                src="media/Radeon RX 9060 XT Challenger 16GB(M1).png"
+                alt=""
+              />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >Asrock Radeon RX 9060 XT Challenger OC</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>8GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>3290 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£299</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">6 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="asus"
+          data-manufacturer="nvidia"
+          data-memory="16"
+          data-title="asus geforce rtx 5080 rog astral oc"
+          data-price="1589"
+          data-propositions="5"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/Asus-rtx-5080.png" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >Asus GeForce RTX 5080 ROG Astral OC</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>16GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR7</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2790 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£1,589</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">5 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+        <div
+          class="product-card"
+          data-brand="gigabyte"
+          data-manufacturer="nvidia"
+          data-memory="8"
+          data-title="gigabyte geforce rtx 5050 windforce oc"
+          data-price="248"
+          data-propositions="3"
+        >
+          <div class="top-side">
+            <div class="left-side">
+              <img src="media/gigabyte-rtx-5050.png" alt="" />
+            </div>
+            <div class="right-col">
+              <a href="" class="product-title"
+                >Gigabyte GeForce RTX 5050 WINDFORCE OC</a
+              >
+              <div class="info">
+                <div class="product-specs">
+                  <img src="media/ram-size-icon.svg" alt="" />
+                  <p>RAM Size: <samp>8GB</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/ram-type-icon.svg" alt="" />
+                  <p>RAM Type: <samp>GDDR6</samp></p>
+                </div>
+                <div class="product-specs">
+                  <img src="media/clock-speed-icon.svg" alt="" />
+                  <p>Memory Clock Speed: <samp>2000 MHz</samp></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-footer">
+            <div class="price-box">
+              <p class="product-price">from <span>£248</span></p>
+            </div>
+            <button class="view-btn">View Details</button>
+            <a href="">3 propositions</a>
+            <button class="fav-btn">
+              <img src="media/heart-icon.svg" alt="" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-top">
+      <p class="footer-title">FOLLOW US</p>
+      <div class="socials">
+        <a href="https://www.facebook.com" class="social-icon">
+          <img src="media/f-icon.svg" alt="facebook" />
+        </a>
+        <a href="https://x.com" class="social-icon">
+          <img src="media/tw-icon.svg" alt="twitter" />
+        </a>
+        <a href="https://www.youtube.com" class="social-icon">
+          <img src="media/yt-icon.svg" alt="youtube" />
+        </a>
+        <a href="https://www.linkedin.com" class="social-icon">
+          <img src="media/in-Icon.svg" alt="linkedin" />
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-columns">
+      <div class="footer-col">
+        <div class="title">Our categories</div>
+        <div class="main-column">
+          <div class="left-column">
+            <a href="graphic-cards.html">Graphic cards</a>
+            <a href="">Processors</a>
+            <a href="">Motherboards</a>
+            <a href="">RAM</a>
+          </div>
+          <div class="right-column">
+            <a href="">Power supplies</a>
+            <a href="">SSD</a>
+            <a href="">Coolers</a>
+            <a href="">PC Cases</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="other-title">For users</div>
+        <div class="column">
+          <a href="">User FAQ</a>
+          <a href="">User Agreement</a>
+          <a href="">Protection Policy</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="other-title">For partners</div>
+        <div class="column">
+          <a href="">Add Your Store</a>
+          <a href="">Advertise With Us</a>
+          <a href="">Register a Manufacturer</a>
+          <a href="">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="other-title">Resources</div>
+        <div class="column">
+          <a href="">For Online Stores</a>
+          <a href="">For Manufacturers</a>
+          <a href="">For Trademark Owners</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2024 Chip Hunter. All rights reserved</div>
+  </footer>
+  <script>
+    let currentSort = null;
+    const sortLinks = document.querySelectorAll("[data-sort]");
+    const productGrid = document.querySelector(".product-grid");
+
+    sortLinks.forEach((link) => {
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
+        currentSort = link.dataset.sort;
+        applyFilters();
+      });
+    });
+
+    function sortProducts(list) {
+      if (!currentSort) return;
+
+      const sorted = [...list];
+
+      if (currentSort === "price-asc")
+        sorted.sort((a, b) => a.dataset.price - b.dataset.price);
+
+      if (currentSort === "price-desc")
+        sorted.sort((a, b) => b.dataset.price - a.dataset.price);
+
+      if (currentSort === "propositions")
+        sorted.sort((a, b) => b.dataset.propositions - a.dataset.propositions);
+
+      sorted.forEach((p) => productGrid.appendChild(p));
+    }
+
+    // filter
+    let searchQuery = (
+      new URLSearchParams(window.location.search).get("search") || ""
+    ).toLowerCase();
+
+    const products = document.querySelectorAll(".product-card");
+    const manufacturerFilters = document.querySelectorAll(
+      ".filter-manufacturer"
+    );
+    const brandFilters = document.querySelectorAll(".filter-brand");
+    const memoryFilters = document.querySelectorAll(".filter-memory");
+
+    const allFilters = [
+      ...manufacturerFilters,
+      ...brandFilters,
+      ...memoryFilters,
+    ];
+
+    allFilters.forEach((filter) => {
+      filter.addEventListener("change", applyFilters);
+    });
+
+    if (searchInput && searchQuery) {
+      searchInput.value = searchQuery;
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener("input", () => {
+        searchQuery = searchInput.value.trim().toLowerCase();
+        applyFilters();
+      });
+    }
+
+    function getActiveValues(filters) {
+      return [...filters].filter((f) => f.checked).map((f) => f.value);
+    }
+
+    function hideProduct(card) {
+      card.classList.add("hidden");
+
+      setTimeout(() => {
+        card.style.display = "none";
+      }, 250);
+    }
+
+    function showProduct(card) {
+      card.style.display = "";
+      requestAnimationFrame(() => {
+        card.classList.remove("hidden");
+      });
+    }
+
+    function applyFilters() {
+      const activeManufacturers = getActiveValues(manufacturerFilters);
+      const activeBrands = getActiveValues(brandFilters);
+      const activeMemory = getActiveValues(memoryFilters);
+
+      let visibleProducts = [];
+
+      products.forEach((product) => {
+        const manufacturer = product.dataset.manufacturer;
+        const brand = product.dataset.brand;
+        const memory = product.dataset.memory;
+        const title = (product.dataset.title || "").toLowerCase();
+
+        const manufacturerMatch =
+          activeManufacturers.length === 0 ||
+          activeManufacturers.includes(manufacturer);
+
+        const brandMatch =
+          activeBrands.length === 0 || activeBrands.includes(brand);
+
+        const memoryMatch =
+          activeMemory.length === 0 || activeMemory.includes(memory);
+
+        const searchMatch = !searchQuery || title.includes(searchQuery);
+
+        if (brandMatch && manufacturerMatch && memoryMatch && searchMatch) {
+          showProduct(product);
+          visibleProducts.push(product);
+        } else {
+          hideProduct(product);
+        }
+      });
+      sortProducts(visibleProducts);
+    }
+    if (products.length) {
+      applyFilters();
+    }
+
+    // menu
+    const menuBtn = document.querySelector(".left-box img:first-child");
+    const categoriesBar = document.querySelector(".categories-bar");
+
+    if (menuBtn && categoriesBar) {
+      menuBtn.addEventListener("click", () => {
+        categoriesBar.classList.toggle("active");
+      });
+    }
+    function goToDetails() {
+      window.location.href = "product.html";
+    }
+  </script>
+</body>

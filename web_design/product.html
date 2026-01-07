@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<head>
+  <title>Chip Hunter</title>
+  <link rel="stylesheet" href="mainCSS.css" />
+</head>
+<body>
+  <header class="top-header">
+    <div class="left-box">
+      <img src="media/menu-icon.svg" alt="menu-icon" />
+      <a href="index.html">
+        <img src="media/logo-icon.svg" alt="chip-hunter-logo" />
+      </a>
+    </div>
+    <div class="center-box">
+      <form id="globalSearch" class="search-box">
+        <input type="text" id="searchInput" placeholder="Search..." />
+        <button type="submit" class="search-btn">
+          <img class="search-icon" src="media/search-icon.svg" alt="search" />
+        </button>
+      </form>
+    </div>
+    <div class="right-box">
+      <a class="favorites-container">
+        <img src="media/heart-icon.svg" alt="heart-icon" />
+        <div class="my-favorites-link">My Favorites</div>
+      </a>
+      <a href="login.html" class="log-in-container">
+        <img src="media/log-in-icon.svg" alt="log-in-icon" />
+        <div class="Log-in">Log-in</div>
+      </a>
+    </div>
+    <div class="categories-bar">
+      <nav class="categories-nav">
+        <a href="graphic-cards.html">Graphic cards</a>
+        <a href="#">Processors</a>
+        <a href="#">Motherboards</a>
+        <a href="#">RAM</a>
+        <a href="#">Power supplies</a>
+        <a href="#">SSD</a>
+        <a href="#">Coolers</a>
+        <a href="#">PC cases</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-container">
+    <div class="product-gallery">
+      <img
+        src="media/msi-rtx-5070-thumbnail.svg"
+        alt="MSI GeForce RTX 5070"
+        class="main-image"
+        id="mainImage"
+      />
+
+      <div class="thumbnails">
+        <button
+          class="thumb active"
+          data-image="media/msi-rtx-5070-thumbnail.svg"
+        >
+          <img src="media/msi-rtx-5070-thumbnail.svg" alt="" />
+        </button>
+        <button class="thumb" data-image="media/msi-rtx-5070-thumb-1.svg">
+          <img src="media/msi-rtx-5070-thumb-1.svg" alt="" />
+        </button>
+        <button class="thumb" data-image="media/msi-rtx-5070-thumb-2.svg">
+          <img src="media/msi-rtx-5070-thumb-2.svg" alt="" />
+        </button>
+        <button class="thumb" data-image="media/msi-rtx-5070-thumb-3.svg">
+          <img src="media/msi-rtx-5070-thumb-3.svg" alt="" />
+        </button>
+      </div>
+    </div>
+
+    <div class="product-info">
+      <h1>MSI GeForce RTX™ 5070 GAMING TRIO OC</h1>
+      <div class="line"></div>
+      <div class="price-range">
+        <span>Price range:</span>
+        <strong>£499 - £699</strong>
+      </div>
+
+      <div class="key-specs">
+        <div class="spec">
+          <img src="media/ram-size-icon.svg" />
+          <div class="right-side">
+            <span class="type">RAM Size</span>
+            <span>12GB</span>
+          </div>
+        </div>
+        <div class="spec">
+          <img src="media/clock-speed-icon.svg" />
+          <div class="right-side">
+            <span class="clock-speed-text">Memory Clock Speed</span>
+            <span class="clock-speed">2610 MHz</span>
+          </div>
+        </div>
+        <div class="spec">
+          <img src="media/ram-type-icon.svg" />
+          <div class="right-side">
+            <span class="ram-type-text">RAM Type</span>
+            <span class="ram-type">GDDR7</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#compare" class="compare-btn">Compare prices</a>
+        <a href="#specifications" class="spec-btn">Specifications</a>
+      </div>
+    </div>
+  </section>
+  <section id="specifications">
+    <div class="category-sign">
+      <h2>Product Specifications</h2>
+    </div>
+    <div class="spec-photo">
+      <img src="media/rtx-5070-spec-photo2.svg" alt="" />
+      <img class="second-image" src="media/rtx-5070-spec-photo1.svg" alt="" />
+    </div>
+
+    <div class="spec-grid">
+      <div class="left-spec">
+        <div class="title-strip">Graphics Memory</div>
+        <div class="light-strip">
+          <span class="spec-color">Series:</span>
+          <span>NVIDIA GeForce RTX 5070</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">TDP:</span>
+          <span>250 W</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">Color:</span>
+          <span>Black</span>
+        </div>
+        <div class="blank"></div>
+        <div class="title-strip">Graphic Chip</div>
+        <div class="light-strip">
+          <span class="spec-color">Chipset Manufacturer:</span>
+          <span>NVIDIA</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">Chipset Codename:</span>
+          <span>Blackwell</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">Chipset:</span>
+          <span>NVIDIA GB205</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">Stream Processing Units:</span>
+          <span>6,144</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">Raytracing Units:</span>
+          <span>48</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">AI accelerators:</span>
+          <span>192</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">CPU Clock Speed:</span>
+          <span>2,325 MHz</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">Boost Clock:</span>
+          <span>2,625 MHz</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">Production Process:</span>
+          <span>5 nm</span>
+        </div>
+        <div class="blank"></div>
+        <div class="title-strip">Graphics Memory</div>
+        <div class="light-strip">
+          <span class="spec-color">Memory Size:</span>
+          <span>12 GB</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">Memory Type:</span>
+          <span>GDDR7</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">Memory Interface:</span>
+          <span>192 Bit</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">Memory Clock Speed:</span>
+          <span>28 Gbps / 14,000 MHz</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">Memory Bandwidth:</span>
+          <span>672 GB/s</span>
+        </div>
+      </div>
+      <div class="right-spec">
+        <div class="title-strip">Slots</div>
+        <div class="light-strip">
+          <span class="spec-color">Slot:</span>
+          <span>PCIe</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">PCIe Version:</span>
+          <span>5.0</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">PCIe Lanes:</span>
+          <span>x16</span>
+        </div>
+        <div class="blank"></div>
+        <div class="title-strip">Dimensions</div>
+        <div class="light-strip">
+          <span class="spec-color">Length:</span>
+          <span>33.8 cm</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">Width:</span>
+          <span>14 cm</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">Weight:</span>
+          <span>1,187 g</span>
+        </div>
+        <div class="blank"></div>
+        <div class="title-strip">Video Output</div>
+        <div class="light-strip">
+          <span class="spec-color">Interfaces:</span>
+          <span>3x Display Port, HDMI</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">HDMI Specification:</span>
+          <span>HDMI 2.1</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">DisplayPort Version:</span>
+          <span>DisplayPort 2.1</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">Max. Resolution:</span>
+          <span>7680 x 4320 pixel</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">Maximum num of Monitors:</span>
+          <span>4</span>
+        </div>
+        <div class="blank"></div>
+        <div class="title-strip">Cooling & Fans</div>
+        <div class="light-strip">
+          <span class="spec-color">Cooling System:</span>
+          <span>Active</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">Cooling Fan Type:</span>
+          <span>MSI Tri Frozr 4</span>
+        </div>
+        <div class="light-strip">
+          <span class="spec-color">Number of Fans:</span>
+          <span>3</span>
+        </div>
+        <div class="dark-strip">
+          <span class="spec-color">Fan Specifications:</span>
+          <span>Zero RPM, Flow Through</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="compare">
+    <div class="category-sign">
+      <h2>Where to Buy</h2>
+    </div>
+    <div class="store-grid">
+      <div class="store-card active">
+        <div class="best-price-badge">Best price right now</div>
+        <div class="logo-box">
+          <img class="logo-img" src="media/amazon-logo.svg" alt="" />
+        </div>
+
+        <div class="line"></div>
+        <div class="second-section">
+          <a
+            >MSI GeForce RTX 5070 12G GAMING TRIO OC Graphics Card - RTX 5070
+            GPU
+            <span
+              >, GDDR7 (28Gbps/192-bit), PCIe 5.0 -TRI FROZR 4 (3 x STORMFORCE
+              FAN) HDMI 2.1b, DisplayPort 2.1b</span
+            ></a
+          >
+          <div>
+            <img src="media/4-5-of-5.svg" alt="" />
+            <span class="item-rating">4.6/5</span>
+            <span class="review">(641 reviews)</span>
+          </div>
+        </div>
+        <div class="line"></div>
+        <div class="third-section">
+          <h2>£499.99</h2>
+          <span class="delivery">FREE Delivery</span>
+          <p class="when">
+            2 - 3 working days. Express Delivery available with Amazon Prime.
+          </p>
+        </div>
+        <div class="line"></div>
+        <div class="fourth-section">
+          <div class="available-box">
+            <div class="dot"></div>
+            <span>available now</span>
+          </div>
+          <a
+            class="store-button"
+            href="https://www.amazon.co.uk/dp/B0DX7GSX7B?m=A3P5ROKL5A1OLE&tag=idealocouk-21&ascsubtag=2026-01-05_c0da3af574bff6f36ac1f0409143c67878b1b2361fc8615081a59df53c6cfd68&th=1"
+            >View in Store</a
+          >
+          <a
+            class="store-link"
+            href="https://www.amazon.co.uk/dp/B0DX7GSX7B?m=A3P5ROKL5A1OLE&tag=idealocouk-21&ascsubtag=2026-01-05_c0da3af574bff6f36ac1f0409143c67878b1b2361fc8615081a59df53c6cfd68&th=1"
+            >amazon.co.uk</a
+          >
+        </div>
+      </div>
+      <div class="store-card">
+        <div class="logo-box">
+          <img class="logo-img" src="media/overclockers-uk-logo.svg" alt="" />
+        </div>
+
+        <div class="line"></div>
+        <div class="second-section">
+          <a
+            href="https://www.overclockers.co.uk/msi-geforce-rtx-5070-gaming-trio-oc-12gb-gddr7-pci-express-graphics-card-gra-msi-04631.html"
+            >MSI GeForce RTX 5070 Gaming Trio OC
+            <span>12GB GDDR7 PCI-Express Graphics Card</span></a
+          >
+          <div>
+            <img src="media/0-of-0.svg" alt="" />
+            <span class="item-rating">No review for this product yet.</span>
+            <span class="review"></span>
+          </div>
+        </div>
+        <div class="line"></div>
+        <div class="third-section">
+          <h2>£559.99</h2>
+          <p class="delivery">FREE Delivery</p>
+          <p class="when">3 - 5 woring days.</p>
+        </div>
+        <div class="line"></div>
+        <div class="fourth-section">
+          <div class="available-box">
+            <div class="dot pre-order"></div>
+            <span>pre order</span>
+          </div>
+          <a
+            class="store-button"
+            href="https://www.overclockers.co.uk/msi-geforce-rtx-5070-gaming-trio-oc-12gb-gddr7-pci-express-graphics-card-gra-msi-04631.html"
+            >View in Store</a
+          >
+          <a
+            class="store-link"
+            href="https://www.overclockers.co.uk/msi-geforce-rtx-5070-gaming-trio-oc-12gb-gddr7-pci-express-graphics-card-gra-msi-04631.html"
+            >overclockers.co.uk</a
+          >
+        </div>
+      </div>
+      <div class="store-card">
+        <div class="logo-box">
+          <img
+            class="logo-img"
+            src="media/currys-logo-black-and-white 3.svg"
+            alt=""
+          />
+        </div>
+
+        <div class="line"></div>
+        <div class="second-section">
+          <a
+            href="https://www.currys.co.uk/products/msi-geforce-rtx-5070-12-gb-gaming-trio-oc-graphics-card-10275101.html?sv1=affiliate&sv_campaign_id=73258&awc=1599_1767568636_524e399ecfc10aba6a1d546f2111356f&srcid=369&xtor=AL-1&cmpid=aff~Idealo~Comparison%20Engine~73258~Idealo+internet+GmbH+-+UK&sv1=affiliate&sv_campaign_id=73258"
+            >MSI GeForce RTX 5070 12 GB GAMING TRIO OC Graphics Card
+            <span> GDDR7 PCI-Express Graphics Card</span></a
+          >
+          <div>
+            <img src="media/5-of-5.svg" alt="" />
+            <span class="item-rating">5/5</span>
+            <span class="review">(10 reviews)</span>
+          </div>
+        </div>
+        <div class="line"></div>
+        <div class="third-section">
+          <h2>£609.00</h2>
+          <span class="delivery">FREE Delivery</span>
+          <p class="when">
+            3-5 working days. FREE in-store collection in as little as 1 HOUR
+          </p>
+        </div>
+        <div class="line"></div>
+        <div class="fourth-section">
+          <div class="available-box">
+            <div class="dot"></div>
+            <span>available now</span>
+          </div>
+          <a
+            class="store-button"
+            href="https://www.currys.co.uk/products/msi-geforce-rtx-5070-12-gb-gaming-trio-oc-graphics-card-10275101.html?sv1=affiliate&sv_campaign_id=73258&awc=1599_1767568636_524e399ecfc10aba6a1d546f2111356f&srcid=369&xtor=AL-1&cmpid=aff~Idealo~Comparison%20Engine~73258~Idealo+internet+GmbH+-+UK&sv1=affiliate&sv_campaign_id=73258"
+            >View in Store</a
+          >
+          <a
+            class="store-link"
+            href="https://www.currys.co.uk/products/msi-geforce-rtx-5070-12-gb-gaming-trio-oc-graphics-card-10275101.html?sv1=affiliate&sv_campaign_id=73258&awc=1599_1767568636_524e399ecfc10aba6a1d546f2111356f&srcid=369&xtor=AL-1&cmpid=aff~Idealo~Comparison%20Engine~73258~Idealo+internet+GmbH+-+UK&sv1=affiliate&sv_campaign_id=73258"
+            >currus.co.uk</a
+          >
+        </div>
+      </div>
+      <div class="store-card">
+        <div class="logo-box">
+          <img class="logo-img" src="media/LO_logo.webp" alt="" />
+        </div>
+
+        <div class="line"></div>
+        <div class="second-section">
+          <a
+            href="https://www.laptopoutlet.co.uk/msi-rtx-5070-12g-gaming-trio-oc.html?sv1=affiliate&sv_campaign_id=73258&utm_source=awin&awc=111534_1767569694_f8c2106fde9035a500d69c06e3761dc3"
+            >MSI Geforce RTX 5070 GAMING TRIO 12GB OC Graphics Card
+            <span
+              >, GDDR7 (28Gbps/192-bit), PCIe 5.0 -TRI FROZR 4 (3 x STORMFORCE
+              FAN) - RGB - HDMI 2.1b, DisplayPort 2.1b</span
+            ></a
+          >
+          <div>
+            <img src="media/5-of-5.svg" alt="" />
+            <span class="item-rating">5/5</span>
+            <span class="review">(26 reviews)</span>
+          </div>
+        </div>
+        <div class="line"></div>
+        <div class="third-section">
+          <h2>£619.99</h2>
+          <span class="delivery">FREE Delivery</span>
+          <p class="when">Usually dispatched within 3 to 4 days.</p>
+        </div>
+        <div class="line"></div>
+        <div class="fourth-section">
+          <div class="available-box">
+            <div class="dot"></div>
+            <span>available now</span>
+          </div>
+          <a
+            class="store-button"
+            href="https://www.laptopoutlet.co.uk/msi-rtx-5070-12g-gaming-trio-oc.html?sv1=affiliate&sv_campaign_id=73258&utm_source=awin&awc=111534_1767569694_f8c2106fde9035a500d69c06e3761dc3"
+            >View in Store</a
+          >
+          <a
+            class="store-link"
+            href="https://www.laptopoutlet.co.uk/msi-rtx-5070-12g-gaming-trio-oc.html?sv1=affiliate&sv_campaign_id=73258&utm_source=awin&awc=111534_1767569694_f8c2106fde9035a500d69c06e3761dc3"
+            >laptopoutlet.co.uk</a
+          >
+        </div>
+      </div>
+      <div class="store-card">
+        <div class="logo-box">
+          <img class="logo-img" src="media/joybuy-logo.png" alt="" />
+        </div>
+
+        <div class="line"></div>
+        <div class="second-section">
+          <a
+            href="https://www.joybuy.co.uk/dp/msi-geforce-rtx-5070-12g-gaming/10369424?siteCode=UK-Site&utm_source=affiliate&utm_medium=idealo&utm_campaign=uk"
+            >MSI GeForce RTX 5070 12G GAMING TRIO OC Graphics Card
+            <span>, GDDR7 PCI-Express Graphics Card</span></a
+          >
+          <div>
+            <img src="media/0-of-0.svg" alt="" />
+            <span class="item-rating">No review for this product yet.</span>
+            <span class="review"></span>
+          </div>
+        </div>
+        <div class="line"></div>
+        <div class="third-section">
+          <h2>£679.99</h2>
+          <p class="delivery">FREE Delivery</p>
+          <p class="when">1-3 days</p>
+        </div>
+        <div class="line"></div>
+        <div class="fourth-section">
+          <div class="available-box">
+            <div class="dot"></div>
+            <span>available now</span>
+          </div>
+          <a
+            class="store-button"
+            href="https://www.joybuy.co.uk/dp/msi-geforce-rtx-5070-12g-gaming/10369424?siteCode=UK-Site&utm_source=affiliate&utm_medium=idealo&utm_campaign=uk"
+            >View in Store</a
+          >
+          <a
+            class="store-link"
+            href="https://www.joybuy.co.uk/dp/msi-geforce-rtx-5070-12g-gaming/10369424?siteCode=UK-Site&utm_source=affiliate&utm_medium=idealo&utm_campaign=uk"
+            >joybuy.co.uk</a
+          >
+        </div>
+      </div>
+      <div class="store-card">
+        <div class="logo-box">
+          <img class="logo-img" src="media/ebay.svg" alt="" />
+        </div>
+
+        <div class="line"></div>
+        <div class="second-section">
+          <a
+            href="https://www.ebay.co.uk/itm/286497857610?toolid=20006&customid=BGIVI58wNJ13SIe62TJevQ"
+            >MSI NVIDIA GeForce RTX 5070 12GB GAMING TRIO
+            <span>OC Blackwell Graphics Card</span></a
+          >
+          <div>
+            <img src="media/5-of-5.svg" alt="" />
+            <span class="item-rating">5/5</span>
+            <span class="review">(13919 reviews)</span>
+          </div>
+        </div>
+        <div class="line"></div>
+        <div class="third-section">
+          <h2>£699.99</h2>
+          <span class="delivery">FREE Delivery</span>
+          <p class="when">
+            Will usually delivered within 3 - 4 working days of receiving
+            cleared payment.
+          </p>
+        </div>
+        <div class="line"></div>
+        <div class="fourth-section">
+          <div class="available-box">
+            <div class="dot"></div>
+            <span>available now</span>
+          </div>
+          <a
+            class="store-button"
+            href="https://www.ebay.co.uk/itm/286497857610?toolid=20006&customid=BGIVI58wNJ13SIe62TJevQ"
+            >View in Store</a
+          >
+          <a
+            class="store-link"
+            href="https://www.ebay.co.uk/itm/286497857610?toolid=20006&customid=BGIVI58wNJ13SIe62TJevQ"
+            >ebay.co.uk</a
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="category-sign">
+      <h2>Video Reviews</h2>
+    </div>
+    <div class="video-grid">
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/L5KpRmzwXaI?si=ohJaO-9fAQPRmMkb"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+      <div class="line"></div>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/5Dp95ndg4Mg?si=VAsTyFzG8Xpcy95W"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="footer-top">
+      <p class="footer-title">FOLLOW US</p>
+      <div class="socials">
+        <a href="https://www.facebook.com" class="social-icon">
+          <img src="media/f-icon.svg" alt="facebook" />
+        </a>
+        <a href="https://x.com" class="social-icon">
+          <img src="media/tw-icon.svg" alt="twitter" />
+        </a>
+        <a href="https://www.youtube.com" class="social-icon">
+          <img src="media/yt-icon.svg" alt="youtube" />
+        </a>
+        <a href="https://www.linkedin.com" class="social-icon">
+          <img src="media/in-Icon.svg" alt="linkedin" />
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-columns">
+      <div class="footer-col">
+        <div class="title">Our categories</div>
+        <div class="main-column">
+          <div class="left-column">
+            <a href="graphic-cards.html">Graphic cards</a>
+            <a href="">Processors</a>
+            <a href="">Motherboards</a>
+            <a href="">RAM</a>
+          </div>
+          <div class="right-column">
+            <a href="">Power supplies</a>
+            <a href="">SSD</a>
+            <a href="">Coolers</a>
+            <a href="">PC Cases</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="other-title">For users</div>
+        <div class="column">
+          <a href="">User FAQ</a>
+          <a href="">User Agreement</a>
+          <a href="">Protection Policy</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="other-title">For partners</div>
+        <div class="column">
+          <a href="">Add Your Store</a>
+          <a href="">Advertise With Us</a>
+          <a href="">Register a Manufacturer</a>
+          <a href="">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="other-title">Resources</div>
+        <div class="column">
+          <a href="">For Online Stores</a>
+          <a href="">For Manufacturers</a>
+          <a href="">For Trademark Owners</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2024 Chip Hunter. All rights reserved</div>
+  </footer>
+  <script>
+    const mainImage = document.getElementById("mainImage");
+    const thumbs = document.querySelectorAll(".thumb");
+
+    thumbs.forEach((thumb) => {
+      thumb.addEventListener("click", () => {
+        mainImage.style.opacity = "0";
+
+        setTimeout(() => {
+          mainImage.src = thumb.dataset.image;
+          mainImage.style.opacity = "1";
+        }, 120);
+
+        thumbs.forEach((t) => t.classList.remove("active"));
+        thumb.classList.add("active");
+      });
+    });
+    // menu
+    const menuBtn = document.querySelector(".left-box img:first-child");
+    const categoriesBar = document.querySelector(".categories-bar");
+
+    if (menuBtn && categoriesBar) {
+      menuBtn.addEventListener("click", () => {
+        categoriesBar.classList.toggle("active");
+      });
+    }
+    function goToDetails() {
+      window.location.href = "product.html";
+    }
+  </script>
+</body>

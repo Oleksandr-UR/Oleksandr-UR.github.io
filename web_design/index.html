@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<head>
+  <title>Chip Hunter</title>
+  <link rel="stylesheet" href="mainCSS.css" />
+</head>
+<body>
+  <header class="top-header">
+    <div class="left-box">
+      <img src="media/menu-icon.svg" alt="menu-icon" />
+      <a href="index.html">
+        <img src="media/logo-icon.svg" alt="chip-hunter-logo" />
+      </a>
+    </div>
+    <div class="center-box">
+      <form id="globalSearch" class="search-box">
+        <input type="text" id="searchInput" placeholder="Search..." />
+        <button type="submit" class="search-btn">
+          <img class="search-icon" src="media/search-icon.svg" alt="search" />
+        </button>
+      </form>
+    </div>
+    <div class="right-box">
+      <a class="favorites-container">
+        <img src="media/heart-icon.svg" alt="heart-icon" />
+        <div class="my-favorites-link">My Favorites</div>
+      </a>
+      <a href="login.html" class="log-in-container">
+        <img src="media/log-in-icon.svg" alt="log-in-icon" />
+        <div class="Log-in">Log-in</div>
+      </a>
+    </div>
+    <div class="categories-bar">
+      <nav class="categories-nav">
+        <a href="graphic-cards.html">Graphic cards</a>
+        <a href="#">Processors</a>
+        <a href="#">Motherboards</a>
+        <a href="#">RAM</a>
+        <a href="#">Power supplies</a>
+        <a href="#">SSD</a>
+        <a href="#">Coolers</a>
+        <a href="#">PC cases</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1>
+          FIND <span style="color: blue">BEST</span>
+          <span style="display: block; margin-left: 12vw"
+            ><span style="color: blue">DEALS</span> HERE</span
+          >
+        </h1>
+        <p id="typing-text">
+          Compare GPUs, CPUs and more across UK retailers — all in one place.
+        </p>
+        <a href="#categories" class="secondary-btn">
+          View Categories
+          <img src="media/arow-down.png" alt="" />
+        </a>
+      </div>
+    </section>
+
+    <div class="sponsors-container">
+      <div class="brand-logos">
+        <div class="trak">
+          <img src="media/amd-logo.svg" alt="amd-logo" />
+          <img src="media/rog-logo.svg" alt="rog-logo" />
+          <img src="media/msi-logo.svg" alt="msi-logo" />
+          <img src="media/nvidia-logo.svg" alt="nvidia-logo" />
+          <img src="media/intel-logo4.svg" alt="Intel_logo" />
+
+          <img src="media/amd-logo.svg" alt="amd-logo" />
+          <img src="media/rog-logo.svg" alt="rog-logo" />
+          <img src="media/msi-logo.svg" alt="msi-logo" />
+          <img src="media/nvidia-logo.svg" alt="nvidia-logo" />
+          <img src="media/intel-logo4.svg" alt="Intel_logo" />
+        </div>
+      </div>
+      <div class="line"></div>
+      <div class="store-logos">
+        <div class="trak">
+          <img src="media/amazon-logo.svg" alt="amazon-log" />
+          <img src="media/currys-logo.svg" alt="currys-logo" />
+          <img src="media/venoscorp-logo.svg" alt="venoscorp-logo" />
+          <img
+            src="media/overclockers-uk-logo.svg"
+            alt="overclockers-uk-logo"
+          />
+          <img src="media/ebay.svg" alt="ebay" />
+          <img src="media/amazon-logo.svg" alt="amazon-log" />
+          <img src="media/currys-logo.svg" alt="currys-logo" />
+          <img src="media/venoscorp-logo.svg" alt="venoscorp-logo" />
+          <img
+            src="media/overclockers-uk-logo.svg"
+            alt="overclockers-uk-logo"
+          />
+          <img src="media/ebay.svg" alt="ebay" />
+        </div>
+      </div>
+    </div>
+
+    <div class="category-sign">
+      <h2>Chose Category</h2>
+    </div>
+
+    <div id="categories" class="category-grid reveal">
+      <a href="graphic-cards.html" class="img-box">
+        <img src="media/GPU.jpg" alt="component" class="component-img" />
+        <div class="component-sign">
+          <p>Graphic Cards</p>
+        </div>
+      </a>
+      <a class="img-box">
+        <img src="media/CPU.jpg" alt="component" class="component-img" />
+        <div class="component-sign">
+          <p>Processors</p>
+        </div>
+      </a>
+      <a class="img-box">
+        <img
+          src="media/motherboards.jpg"
+          alt="component"
+          class="component-img"
+        />
+        <div class="component-sign">
+          <p>Motherboards</p>
+        </div>
+      </a>
+      <a class="img-box">
+        <img src="media/RAM.jpg" alt="component" class="component-img" />
+        <div class="component-sign">
+          <p>RAM</p>
+        </div>
+      </a>
+      <a class="img-box">
+        <img
+          src="media/power-supply.jpg"
+          alt="component"
+          class="component-img"
+        />
+        <div class="component-sign">
+          <p>Power Supplys</p>
+        </div>
+      </a>
+      <a class="img-box">
+        <img src="media/SSD.jpg" alt="component" class="component-img" />
+        <div class="component-sign">
+          <p>SSD</p>
+        </div>
+      </a>
+      <a class="img-box">
+        <img src="media/Cooler.webp" alt="component" class="component-img" />
+        <div class="component-sign">
+          <p>Coolers</p>
+        </div>
+      </a>
+      <a class="img-box">
+        <img src="media/PC-Case.jpg" alt="component" class="component-img" />
+        <div class="component-sign">
+          <p>PC Cases</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="category-sign">
+      <h2>Popular Right Now</h2>
+    </div>
+
+    <a class="popular-box reveal">
+      <div onclick="goToDetails()" class="popular-container">
+        <div class="product-image">
+          <img
+            src="media/msi-rtx-5070-thumbnail.svg"
+            alt="msi-rtx-5070-thumbnail"
+          />
+        </div>
+        <div class="item-name">MSI GeForce RTX™ 5070 12G GAMING TRIO OC</div>
+        <div class="line"></div>
+        <div class="card-bottom">
+          <p class="price-label">from <span>£499</span></p>
+          <button onclick="goToDetails()" class="view-button">
+            View Details
+          </button>
+        </div>
+      </div>
+
+      <div class="popular-container">
+        <div class="product-image">
+          <img
+            src="media/ryzen-7-5800x-thumbnail.svg"
+            alt="msi-rtx-5070-thumbnail"
+          />
+        </div>
+        <div class="item-name">
+          AMD Ryzen 7 5800X Eight Core 4.7GHz Processor
+        </div>
+        <div class="line"></div>
+        <div class="card-bottom">
+          <p class="price-label">from <span>£139</span></p>
+          <button class="view-button">View Details</button>
+        </div>
+      </div>
+
+      <div class="popular-container">
+        <div class="product-image">
+          <img
+            src="media/rx-9070-xt-thumbnail.svg"
+            alt="msi-rtx-5070-thumbnail"
+          />
+        </div>
+        <div class="item-name">MSI GeForce RTX™ 5070 12G GAMING TRIO OC</div>
+        <div class="line"></div>
+        <div class="card-bottom">
+          <p class="price-label">from <span>£574</span></p>
+          <button class="view-button">View Details</button>
+        </div>
+      </div>
+    </a>
+
+    <div class="category-sign">
+      <h2>Why use Chip Hunter</h2>
+    </div>
+    <div class="about-us-description">
+      We help people find the best prices for PC components across UK retailers.
+      Compare GPUs, CPUs and more - in one place!
+    </div>
+    <div class="why-cards reveal">
+      <div class="why-card">
+        <img class="icon" src="media/search-icon-2.svg" alt="search-icon-2" />
+        <h3>Compare Prices</h3>
+        <div class="details">
+          Find the lowest prices across dozens of UK retailers — instantly.
+        </div>
+      </div>
+
+      <div class="why-card">
+        <img
+          class="icon"
+          src="media/save-money-icon.svg"
+          alt="save-money-icon"
+        />
+        <h3>Save Money</h3>
+        <div class="details">
+          We analyse offers from trusted stores to ensure you never
+        </div>
+      </div>
+
+      <div class="why-card">
+        <img class="icon" src="media/specs-icon.svg" alt="specs-icon" />
+        <h3>Compare Specs</h3>
+        <div class="details">
+          See detailed GPU/CPU specifications side-by-side before purchasing.
+        </div>
+      </div>
+    </div>
+
+    <div class="category-sign">
+      <h2>Latest Tech News</h2>
+    </div>
+    <div class="news-grid">
+      <div class="news-box">
+        <img class="news-img" src="media/cpu-news.png" alt="cpu-news" />
+        <div class="background">
+          <div class="content">
+            <div class="author-box">
+              <div class="line"></div>
+              <p class="prepared-by">Prepared by:</p>
+              <img class="logo" src="media/wccftech-logo.svg" alt="wccftech" />
+            </div>
+            <div class="news-title">
+              Qualcomm’s Chipsets Are the Preferred Choice, Company Survey
+              Reveals Consumers Are Three Times More Willing To Purchase
+              Smartphones Featuring Snapdragon SoCs
+            </div>
+            <a
+              class="read-more-text"
+              href="https://wccftech.com/qualcomm-survey-customers-three-times-willing-to-pay-for-snapdragon-smartphones/"
+              >Read more ...</a
+            >
+            <div class="author-date">
+              <a class="author-name" href="https://wccftech.com/author/hms/"
+                >Hassan Mujtaba</a
+              >
+              • Nov 18, 2025 at 02:30pm EST
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="white-line"></div>
+      <div class="news-box">
+        <img class="news-img" src="media/ram-news.png" alt="ram-news" />
+        <div class="background">
+          <div class="content">
+            <div class="author-box">
+              <div class="line"></div>
+              <p class="prepared-by">Prepared by:</p>
+              <img
+                class="toms-hardware"
+                src="media/toms-hardware-logo.svg"
+                alt="toms-hardware"
+              />
+            </div>
+            <div class="news-title">
+              Asus, MSI, other manufacturers panic-buying RAM stocks, while
+              major memory chipmakers rake in profits — massive demand for HBM
+              and RDIMM for data centers driving shortage
+            </div>
+            <a
+              class="read-more-text"
+              href="https://www.tomshardware.com/pc-components/dram/asus-msi-other-manufacturers-panic-buying-ram-stocks-while-major-memory-chipmakers-rake-in-profits-massive-demand-for-hbm-and-rdimm-for-data-centers-driving-shortage"
+              >Read more ...</a
+            >
+            <div class="author-date">
+              <a
+                class="author-name"
+                href="https://www.tomshardware.com/uk/author/jowi-morales"
+                >Jowi Morales</a
+              >
+              • Nov 16, 2025
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <p class="footer-title">FOLLOW US</p>
+      <div class="socials">
+        <a href="https://www.facebook.com" class="social-icon">
+          <img src="media/f-icon.svg" alt="facebook" />
+        </a>
+        <a href="https://x.com" class="social-icon">
+          <img src="media/tw-icon.svg" alt="twitter" />
+        </a>
+        <a href="https://www.youtube.com" class="social-icon">
+          <img src="media/yt-icon.svg" alt="youtube" />
+        </a>
+        <a href="https://www.linkedin.com" class="social-icon">
+          <img src="media/in-Icon.svg" alt="linkedin" />
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-columns">
+      <div class="footer-col">
+        <div class="title">Our categories</div>
+        <div class="main-column">
+          <div class="left-column">
+            <a href="graphic-cards.html">Graphic cards</a>
+            <a href="">Processors</a>
+            <a href="">Motherboards</a>
+            <a href="">RAM</a>
+          </div>
+          <div class="right-column">
+            <a href="">Power supplies</a>
+            <a href="">SSD</a>
+            <a href="">Coolers</a>
+            <a href="">PC Cases</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="other-title">For users</div>
+        <div class="column">
+          <a href="">User FAQ</a>
+          <a href="">User Agreement</a>
+          <a href="">Protection Policy</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="other-title">For partners</div>
+        <div class="column">
+          <a href="">Add Your Store</a>
+          <a href="">Advertise With Us</a>
+          <a href="">Register a Manufacturer</a>
+          <a href="">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <div class="other-title">Resources</div>
+        <div class="column">
+          <a href="">For Online Stores</a>
+          <a href="">For Manufacturers</a>
+          <a href="">For Trademark Owners</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">© 2024 Chip Hunter. All rights reserved</div>
+  </footer>
+  <script>
+    const searchForm = document.getElementById("globalSearch");
+    const searchInput = document.getElementById("searchInput");
+
+    if (searchForm && searchInput) {
+      searchForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const query = searchInput.value.trim();
+        if (!query) return;
+
+        window.location.href =
+          "graphic-cards.html?search=" + encodeURIComponent(query);
+      });
+    }
+
+    // menu
+    const menuBtn = document.querySelector(".left-box img:first-child");
+    const categoriesBar = document.querySelector(".categories-bar");
+
+    if (menuBtn && categoriesBar) {
+      menuBtn.addEventListener("click", () => {
+        categoriesBar.classList.toggle("active");
+      });
+    }
+    function goToDetails() {
+      window.location.href = "product.html";
+    }
+
+    // animation
+    const revealElements = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.15,
+      }
+    );
+
+    revealElements.forEach((el) => observer.observe(el));
+  </script>
+</body>

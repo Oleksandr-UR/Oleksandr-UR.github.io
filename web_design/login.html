@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<head>
+  <title>Chip Hunter</title>
+  <link rel="stylesheet" href="mainCSS.css" />
+</head>
+<body>
+  <section class="main-content">
+    <div class="login-box">
+      <div class="logo-con">
+        <img class="main-logo" src="media/logo-icon.svg" alt="" />
+      </div>
+      <div class="login-title-grid">
+        <div class="line"></div>
+        <h3>Login</h3>
+        <div class="line"></div>
+      </div>
+      <div class="login-col">
+        <div class="bar-section">
+          <div class="bar">
+            <input type="text" placeholder="Email" />
+            <img class="email-icon" src="media/email-address-icon.svg" alt="" />
+          </div>
+          <div class="login-col">
+            <div class="bar">
+              <input type="text" placeholder="Password" />
+              <img class="lock-icon" src="media/lock-icon.svg" alt="" />
+            </div>
+          </div>
+        </div>
+        <a class="forgot-password" href="">Forgot Password?</a>
+        <button onclick="goToHome()" class="login-btn">Login</button>
+        <p class="other-method">or continue with</p>
+        <div class="other-log">
+          <button>
+            <img src="media/flat-color-icons_google.svg" alt="" />
+          </button>
+          <button><img src="media/akar-icons_github-fill.svg" alt="" /></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    function goToHome() {
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
